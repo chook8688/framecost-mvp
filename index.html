@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FrameCost — AI Video Workflow Costs</title>
+  <style>
+    body{font-family:system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 16px;background:#0f1115;color:#eef1f4}
+    .meta{color:#9aa4b2;font-size:14px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+    button{background:#1b202b;color:#eef1f4;border:1px solid #2d3546;border-radius:8px;padding:6px 12px;cursor:pointer}
+    button.active{background:#eef1f4;color:#0f1115;font-weight:600}
+    .card{border:1px solid #262b36;border-radius:12px;padding:16px;margin:12px 0;background:#161a22}
+    .card h3{margin:0 0 6px}
+  </style>
+</head>
+<body>
+  <h1>FrameCost</h1>
+  <p class="meta">Real-cost AI video workflows. Updated with human approval.</p>
+  <div class="filters" id="filters"></div>
+  <div id="list"></div>
+  <script>
+    let allItems = [];
+    let current = 'All';
+    function render() {
+      const cats = ['All', ...new Set(allItems.map(i => i.category))];
+      document.getElementById('filters').innerHTML = cats.map(c =>
+        `<button class="${c===current?'active':''}" onclick="setCat('${c.replace(/'/g,"\\'")}')">${c}</button>`
+      ).join('');
+      const rows = current === 'All' ? allItems : allItems.filter(i => i.category === current);
+      document.getElementById('list').innerHTML = rows.map(x => `
+        <div class="card">
+          <h3>${x.title}</h3>
+          <div class="meta">${x.category} · ${x.budget} · ${x.cost_per_video} · Verified ${x.verified}</div>
+          <p><strong>Stack:</strong> ${x.stack.join(', ')}</p>
+          <p><strong>Bottleneck:</strong> ${x.bottleneck}</p>
+        </div>
+      `).join('');
+    }
+    window.setCat = c => { current = c; render(); };
+    fetch('./data.json').then(r => r.json()).then(items => { allItems = items; render(); });
+  </script>
+</body>
+</html>
