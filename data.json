@@ -1,0 +1,122 @@
+[
+  {
+    "id": "doc-2d-0-credits",
+    "title": "2D Documentary (0 video credits)",
+    "category": "2D Documentary",
+    "budget": "~20 €/mo",
+    "stack": ["Google AI Pro (Flow / Nano Banana)", "Claude Code", "FFmpeg"],
+    "cost_per_video": "~0 € extra",
+    "bottleneck": "Daily quotas and tiny text breaking on zoom.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "shorts-batch-ffmpeg",
+    "title": "Shorts batch with automated cuts",
+    "category": "Shorts",
+    "budget": "Free / Low",
+    "stack": ["Claude Code", "FFmpeg"],
+    "cost_per_video": "~0 € extra",
+    "bottleneck": "Audio sync drift if you chain too many filters.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "cloud-vs-local-render",
+    "title": "Cloud-first render workflow",
+    "category": "Workflow",
+    "budget": "Subscription",
+    "stack": ["Cloud generators", "Local FFmpeg"],
+    "cost_per_video": "Predictable",
+    "bottleneck": "Long local GPU renders tie up your PC.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "pov-cooking-ambient",
+    "title": "Silent POV cooking with ambient audio",
+    "category": "POV / Niche",
+    "budget": "Low",
+    "stack": ["Action cam / POV clip", "FFmpeg", "Light color pass"],
+    "cost_per_video": "~0 € extra",
+    "bottleneck": "Consistent exposure and loud kitchen noise spikes.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "static-stills-ken-burns",
+    "title": "Illustrated stills + motion passes",
+    "category": "2D Documentary",
+    "budget": "~20 €/mo",
+    "stack": ["Image generator", "FFmpeg zoompan/xfade"],
+    "cost_per_video": "~0 € extra",
+    "bottleneck": "Repetitive camera motion in 8-12 min videos.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "hybrid-keyframe-video",
+    "title": "Keyframe + selective motion clips",
+    "category": "Hybrid",
+    "budget": "Medium",
+    "stack": ["Still keyframes", "Video generator", "FFmpeg"],
+    "cost_per_video": "Variable credits",
+    "bottleneck": "Credit burn if you regenerate full shots for minor fixes.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "subtitle-burn-qc",
+    "title": "Subtitle burn-in & contrast pass",
+    "category": "Post-production",
+    "budget": "Free",
+    "stack": ["SRT/ASS captions", "FFmpeg"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Unreadable lines over bright dust or sky frames.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "audio-loudness-norm",
+    "title": "Voice + ambience loudness normalization",
+    "category": "Audio",
+    "budget": "Free",
+    "stack": ["FFmpeg loudnorm", "SFX bed"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Ducking music too hard kills dramatic pauses.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "fact-check-script-loop",
+    "title": "Two-pass script & fact verification",
+    "category": "Scripting",
+    "budget": "Subscription",
+    "stack": ["Drafting LLM", "Review LLM"],
+    "cost_per_video": "Included in plan",
+    "bottleneck": "Name/date hallucinations if unverified against sources.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "thumbnail-ab-batch",
+    "title": "Thumbnail concept & contrast batch",
+    "category": "Packaging",
+    "budget": "Low",
+    "stack": ["Image generator", "Manual typography"],
+    "cost_per_video": "Low",
+    "bottleneck": "Over-cluttered text shrinks poorly on mobile.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "repo-backed-directory",
+    "title": "JSON-backed directory + weekly draft",
+    "category": "Ops / Growth",
+    "budget": "0 € (Hobby)",
+    "stack": ["GitHub", "Vercel", "Agent drafts"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Stale entries if nobody reviews PRs/diffs.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "human-gate-newsletter",
+    "title": "Approval-gated newsletter loop",
+    "category": "Monetization",
+    "budget": "0 € (Free tier)",
+    "stack": ["Draft agent", "Resend (manual send)"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Deliverability drops without a custom domain later.",
+    "verified": "2026-12"
+  }
+]
