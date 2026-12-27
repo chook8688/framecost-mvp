@@ -3,7 +3,7 @@
     "id": "doc-2d-0-credits",
     "title": "2D Documentary (0 video credits)",
     "category": "2D Documentary",
-    "budget": "~20 €/mo",
+    "budget": "~20 €/mo + Claude plan/API",
     "stack": ["Google AI Pro (Flow / Nano Banana)", "Claude Code", "FFmpeg"],
     "cost_per_video": "~0 € extra",
     "bottleneck": "Daily quotas and tiny text breaking on zoom.",
@@ -13,7 +13,7 @@
     "id": "shorts-batch-ffmpeg",
     "title": "Shorts batch with automated cuts",
     "category": "Shorts",
-    "budget": "Free / Low",
+    "budget": "Claude plan/API + FFmpeg",
     "stack": ["Claude Code", "FFmpeg"],
     "cost_per_video": "~0 € extra",
     "bottleneck": "Audio sync drift if you chain too many filters.",
@@ -117,6 +117,26 @@
     "stack": ["Draft agent", "Resend (manual send)"],
     "cost_per_video": "0 €",
     "bottleneck": "Deliverability drops without a custom domain later.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "local-tts-faceless-explainer",
+    "title": "Faceless explainer with local AI voiceover",
+    "category": "Hybrid",
+    "budget": "Free",
+    "stack": ["Piper (local TTS)", "Own stills / screen captures", "FFmpeg"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Mispronounced names, acronyms and numbers need a manual listen.",
+    "verified": "2026-12"
+  },
+  {
+    "id": "local-whisper-captions",
+    "title": "Local AI captions with manual review",
+    "category": "Post-production",
+    "budget": "Free",
+    "stack": ["whisper.cpp", "Manual SRT review", "FFmpeg"],
+    "cost_per_video": "0 €",
+    "bottleneck": "Invented text over silence or music if nobody reviews the SRT.",
     "verified": "2026-12"
   }
 ]
